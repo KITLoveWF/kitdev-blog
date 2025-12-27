@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_layout_service_previews",
+  "info": {
+    "displayName": "ServicesPreview",
+    "icon": "server"
+  },
+  "options": {},
+  "attributes": {
+    "services": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::service.service"
+    }
+  },
+  "config": {}
+}

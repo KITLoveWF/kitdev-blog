@@ -1,0 +1,42 @@
+{
+  "kind": "singleType",
+  "collectionName": "company_infors",
+  "info": {
+    "singularName": "company-infor",
+    "pluralName": "company-infors",
+    "displayName": "CompanyInfor"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "logo": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "socialLinks": {
+      "type": "component",
+      "component": "config.social-link",
+      "repeatable": true
+    },
+    "companyEmail": {
+      "type": "email",
+      "required": true
+    },
+    "companyName": {
+      "type": "string",
+      "required": true
+    },
+    "vat": {
+      "type": "string",
+      "required": false
+    },
+    "companyAddress": {
+      "type": "string"
+    }
+  }
+}
